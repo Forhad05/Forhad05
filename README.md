@@ -24,6 +24,38 @@ I’ve worked on over 170 Shopify stores. For theme changes, I reproduce the iss
 [Connect on LinkedIn](https://www.linkedin.com/in/mahafuzul-haq/) or [tell me what you’re trying to fix](https://systemdevify.com/contact/).
 
 <details>
+<summary>Core Tech Stack</summary>
+
+<p>
+  <img alt="Shopify Liquid" src="https://img.shields.io/badge/Shopify%20Liquid-95BF47?style=for-the-badge&logo=shopify&logoColor=white" />
+  <img alt="Section Schema" src="https://img.shields.io/badge/Section%20Schema-95BF47?style=for-the-badge&logo=shopify&logoColor=white" />
+  <img alt="Dawn" src="https://img.shields.io/badge/Dawn-000000?style=for-the-badge&logo=shopify&logoColor=white" />
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img alt="Web Components" src="https://img.shields.io/badge/Web%20Components-29ABE2?style=for-the-badge&logo=webcomponents.org&logoColor=white" />
+  <img alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img alt="CSS3" src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+  <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+</p>
+
+</details>
+
+<details>
+<summary>System Understanding</summary>
+
+<p>
+  <img alt="NixOS" src="https://img.shields.io/badge/NixOS-5277C3?style=flat-square&logo=nixos&logoColor=white" />
+  <img alt="CachyOS" src="https://img.shields.io/badge/CachyOS-0F94D2?style=flat-square&logo=archlinux&logoColor=white" />
+  <img alt="Arch Linux with Hyprland" src="https://img.shields.io/badge/Arch%20%28Hyprland%29-1793D1?style=flat-square&logo=archlinux&logoColor=white" />
+  <img alt="Ubuntu with GNOME" src="https://img.shields.io/badge/Ubuntu%20%28GNOME%29-E95420?style=flat-square&logo=ubuntu&logoColor=white" />
+  <img alt="Linux Mint with XFCE" src="https://img.shields.io/badge/Linux%20Mint%20%28XFCE%29-87CF3E?style=flat-square&logo=linuxmint&logoColor=white" />
+  <img alt="Fedora with KDE" src="https://img.shields.io/badge/Fedora%20%28KDE%29-51A2DA?style=flat-square&logo=fedora&logoColor=white" />
+  <img alt="Kali Linux with KDE and GNOME" src="https://img.shields.io/badge/Kali%20Linux%20%28KDE%2C%20GNOME%29-557C94?style=flat-square&logo=kalilinux&logoColor=white" />
+  <img alt="Windows XP, 7, 8, 10, 11 and WSL" src="https://img.shields.io/badge/Windows%28XP%2C%207%2C%208%2C%2010%2C%2011%29%2C%20WSL-0078D6?style=flat-square&logo=windows&logoColor=white" />
+</p>
+
+</details>
+
+<details>
 <summary>GitHub activity</summary>
 
 ![GitHub contribution stats](./profile/stats.svg)
