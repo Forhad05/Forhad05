@@ -40,6 +40,19 @@ I’ve worked on over 170 Shopify stores. For theme changes, I reproduce the iss
 </details>
 
 <details>
+<summary>Working With, Not Claiming Mastery Of</summary>
+
+<p>
+  <img alt="React" src="https://img.shields.io/badge/React-3a4a52?style=flat-square&logo=react&logoColor=61DAFB" />
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3a4a52?style=flat-square&logo=typescript&logoColor=3178C6" />
+  <img alt="Polaris" src="https://img.shields.io/badge/Polaris-3a4a52?style=flat-square&logo=shopify&logoColor=95BF47" />
+  <img alt="Prisma" src="https://img.shields.io/badge/Prisma-3a4a52?style=flat-square&logo=prisma&logoColor=white" />
+  <img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-3a4a52?style=flat-square&logo=mongodb&logoColor=47A248" />
+</p>
+
+</details>
+
+<details>
 <summary>System Understanding</summary>
 
 <p>
@@ -51,6 +64,19 @@ I’ve worked on over 170 Shopify stores. For theme changes, I reproduce the iss
   <img alt="Fedora with KDE" src="https://img.shields.io/badge/Fedora%20%28KDE%29-51A2DA?style=flat-square&logo=fedora&logoColor=white" />
   <img alt="Kali Linux with KDE and GNOME" src="https://img.shields.io/badge/Kali%20Linux%20%28KDE%2C%20GNOME%29-557C94?style=flat-square&logo=kalilinux&logoColor=white" />
   <img alt="Windows XP, 7, 8, 10, 11 and WSL" src="https://img.shields.io/badge/Windows%28XP%2C%207%2C%208%2C%2010%2C%2011%29%2C%20WSL-0078D6?style=flat-square&logo=windows&logoColor=white" />
+</p>
+
+</details>
+
+<details>
+<summary>Work Environment & Services</summary>
+
+<p>
+  <img alt="VS Code" src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" />
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+  <img alt="Vercel" src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" />
+  <img alt="Resend" src="https://img.shields.io/badge/Resend-000000?style=flat-square&logo=resend&logoColor=white" />
+  <img alt="Klaviyo" src="https://img.shields.io/badge/Klaviyo-000000?style=flat-square&logo=klaviyo&logoColor=25D366" />
 </p>
 
 </details>
